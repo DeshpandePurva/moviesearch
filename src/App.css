@@ -1,0 +1,64 @@
+.app-container {
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+}
+.search-box input {
+  padding: 10px;
+  width: 250px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff9800;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+.error {
+  color: #ff4444;
+  margin-top: 10px;
+}
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: center;
+}
+.movie-card {
+  cursor: pointer;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+.movie-card:hover {
+  transform: scale(1.05);
+}
+.movie-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+.movie-details {
+  margin-top: 20px;
+}
+.movie-details button {
+  padding: 8px 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff5722;
+  color: white;
+  cursor: pointer;
+}
